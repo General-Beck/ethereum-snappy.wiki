@@ -54,7 +54,8 @@ GNU Parted 3.2
 (parted) quit
 du -m ubuntu-15.04-snappy-amd64-generic.img 
 8193	ubuntu-15.04-snappy-amd64-generic.img
-```                         
+```      
+                   
 ### Now you can launch this virtual machine with KVM:
 ```
 kvm -m 1024 -redir :8090::80 -redir :8022::22 -redir :8545::8545 --redir :30303::30303 --redir :4200::4200  ubuntu-15.04-snappy-amd64-generic.img
@@ -64,6 +65,11 @@ You can work in kvm or get access on ssh
 ssh ubuntu@localhost -p 8022
 ```
 User:pass - ubuntu:ubuntu
+
+## Ubuntu Core in cloud, bare metal, Raspberry Pi etc.
+
+Here you will be able to select any of the options of start of [Ubuntu Core](https://developer.ubuntu.com/en/snappy/start/) suitable you
+
 ## Install snappy
 ```
 snappy search gethd
