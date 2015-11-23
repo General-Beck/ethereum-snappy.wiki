@@ -1,6 +1,6 @@
-#Get started
+# Get started
 
-##Launch Snappy locally with KVM on Linux
+## Launch Snappy locally with KVM on Linux
 
 The current release of Ubuntu Core is available as a KVM virtual machine. On Ubuntu, you can install KVM and verify that your hardware can run virtual machines like this:
 
@@ -23,8 +23,7 @@ Download the KVM images (x86):
 wget http://releases.ubuntu.com/15.04/ubuntu-15.04-snappy-amd64-generic.img.xz
 unxz ubuntu-15.04-snappy-amd64-generic.img.xz
 ```
-Now you can launch this virtual machine with KVM:
-Increase image size to 8 GB
+## Increase image size to 8 GB
 ```
 dd if=/dev/zero of=ubuntu-15.04-snappy-amd64-generic.img bs=1M count=0 seek=8192
 du -m --apparent-size ubuntu-15.04-snappy-amd64-generic.img
@@ -56,6 +55,22 @@ GNU Parted 3.2
 du -m ubuntu-15.04-snappy-amd64-generic.img 
 8193	ubuntu-15.04-snappy-amd64-generic.img
 ```                         
-
-
+### Now you can launch this virtual machine with KVM:
+```
+kvm -m 1024 -redir :8090::80 -redir :8022::22 -redir :8545::8545 --redir :30303::30303 --redir :4200::4200  ubuntu-15.04-snappy-amd64-generic.img
+```
+You can work in kvm or get access on ssh
+```
+ssh ubuntu@localhost -p 8022
+```
+User:pass - ubuntu:ubuntu
+## Install snappy
+```
+snappy search gethd
+sudo snappy install gethd
+```
+or put it locally
+```
+snappy-remote --url=ssh://localhost:8022 install gethd_x.x.x_multi.snap
+```
 
