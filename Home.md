@@ -1,10 +1,11 @@
-##Get started
+#Get started
 
-#Launch Snappy locally with KVM on Linux
+##Launch Snappy locally with KVM on Linux
 
 The current release of Ubuntu Core is available as a KVM virtual machine. On Ubuntu, you can install KVM and verify that your hardware can run virtual machines like this:
 
-```sudo apt-get install qemu-kvm
+```
+sudo apt-get install qemu-kvm
 ...say yes and install the packages...
 
 kvm-ok
@@ -16,7 +17,6 @@ This is the best outcome — it means that snappy will run fast on your system, 
 Next, download the following release of Ubuntu Core, it's about a 100MB compressed image:
 
 Download the KVM images (x86):
-
     [15.04/stable](http://releases.ubuntu.com/15.04/ubuntu-15.04-snappy-amd64-generic.img.xz)
     [15.04/edge](http://cdimage.ubuntu.com/ubuntu-snappy/15.04/edge/ubuntu-15.04-snappy-amd64-generic.img.xz)
 ```
