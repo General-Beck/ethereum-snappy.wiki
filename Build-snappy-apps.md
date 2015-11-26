@@ -27,14 +27,9 @@ https://wiki.ubuntu.com/SecurityTeam/Specifications/SnappyConfinement
 This is often helpful when developing your app or policy for it:
 
 In one terminal launch snappy-debug.security scanlog:
-
-        ```sudo snappy-debug.security scanlog```
-
+``sudo snappy-debug.security scanlog``
 In another:
-
-        ```sudo snappy service logs <snap name>```
-
+``sudo snappy service logs <snap name>``
 Then launch the app with snappy service start like above, or launch manually under confinement with:
-
-        ```aa-exec -p <profile name> -- /apps/<pkgname>/<version>/...```
+``aa-exec -p <profile name> -- /apps/<pkgname>/<version>/...``
 
