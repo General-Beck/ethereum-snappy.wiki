@@ -25,10 +25,16 @@ https://wiki.ubuntu.com/SecurityTeam/Specifications/SnappyConfinement
 *    ``sudo snappy service stop <snap name>`` and ``sudo snappy service start <snap name>`` to stop and start services
     
 This is often helpful when developing your app or policy for it:
+
 In one terminal launch snappy-debug.security scanlog:
+
         ```sudo snappy-debug.security scanlog```
+
 In another:
+
         ```sudo snappy service logs <snap name>```
+
 Then launch the app with snappy service start like above, or launch manually under confinement with:
+
         ```aa-exec -p <profile name> -- /apps/<pkgname>/<version>/...```
 
